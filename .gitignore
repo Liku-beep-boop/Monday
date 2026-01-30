@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entorno
+venv/
+.env
+
+# Build
+build/
+dist/
+*.spec
+
+# Output
+output/*
+!output/.gitkeep
+
+# Ejecutables externos
+ffmpeg.exe
+gswin64c.exe
+
+# OS
+.DS_Store
+Thumbs.db
