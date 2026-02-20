@@ -1,14 +1,13 @@
 LIMITES_MB = {
-    # Documentos
+    # Documents
     "pdf": 10,
     "doc": 10, "docx": 10,
     "xls": 10, "xlsx": 10,
     "odt": 10, "ods": 10,
 
-    # Imágenes
+    # Images
     "jpg": 3, "jpeg": 3, "png": 3, "gif": 3,
     "bmp": 3, "webp": 3, "tiff": 3, "tif": 3,
-    "heif": 3, "heic": 3,
 
     # Video
     "mp4": 14, "avi": 14, "mov": 14, "mkv": 14,
